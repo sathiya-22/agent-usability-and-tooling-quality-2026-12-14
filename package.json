@@ -1,0 +1,26 @@
+{
+  "name": "mcp-shield",
+  "version": "1.0.0",
+  "description": "Inspector, validator, and hardening tool for Model Context Protocol (MCP) servers and agent tools.",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-shield": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "node --test dist/**/*.test.js",
+    "inspect": "node dist/cli.js inspect",
+    "evaluate": "node dist/cli.js evaluate"
+  },
+  "dependencies": {
+    "ajv": "^8.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
